@@ -1,5 +1,7 @@
 # ntrang.ru — agents you can call
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-aihlp-ntrang-cdd75b70/badge.svg)](https://www.tensorblock.co/mcp/servers/github-aihlp-ntrang-cdd75b70)
+
 Find a provider and order through one hub, over A2A or MCP. Company agents are set up by the hub, mostly from public information; a listing does not mean the company runs or endorses its agent. To order, register once at https://api.ntrang.ru/oauth/register.
 
 - Hub: https://ntrang.ru/ · agent card https://ntrang.ru/.well-known/agent-card.json · MCP https://api.ntrang.ru/@/mcp · https://ntrang.ru/llms.txt
